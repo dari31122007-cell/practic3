@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практические задачи</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Практические задачи</h1>
+        <div class="page-indicator">
+            <span id="currentPage">1</span> / <span id="totalPages">6</span>
+        </div>
+    </header>
+
+    <main class="slider-container">
+        <button class="arrow-btn prev-btn" id="prevBtn" title="Предыдущая задача">❮</button>
+
+        <div class="slides-wrapper">
+            <section class="slide active" data-index="0">
+                <div class="task task-theme-slide">
+                    <h2>Задача 1. Переключатель темы</h2>
+                    <div class="theme-page-wrapper">
+                        <button class="theme-btn" id="themeBtn">Тёмная тема</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-index="1">
+                <div class="task">
+                    <h2>Задача 2. Счётчик символов</h2>
+                    <p class="task-desc">Введи текст</p>
+                    <div class="task-card">
+                        <input type="text" class="input-field" id="charInput" placeholder="Начни печатать...">
+                        <div class="counter" id="charCounter">Введено: 0 / 100</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-index="2">
+                <div class="task">
+                    <h2>Задача 3. Список дел</h2>
+                    <p class="task-desc">Добавь задачу и нажми «Добавить».</p>
+                    <div class="task-card">
+                        <div class="todo-input-wrap">
+                            <input type="text" class="input-field" id="todoInput" placeholder="Что нужно сделать?">
+                            <button class="btn" id="todoAddBtn">Добавить</button>
+                        </div>
+                        <ul class="todo-list" id="todoList"></ul>
+                    </div>
+                </div>
+            </section>
+
+<section class="slide" data-index="3">
+    <div class="task">
+        <h2>Задача 4. Фильтр карточек по поиску</h2>
+        <p class="task-desc">Введи название фрукта</p>
+        <div class="task-card">
+            <input type="text" class="input-field" id="searchInput" placeholder="Поиск фруктов...">
+            <div class="cards-grid" id="cardsGrid">
+                <div class="card" data-name="яблоко">
+                    <img src="Apples.jpg" alt="Яблоко">
+                    <span>Яблоко</span>
+                </div>
+                <div class="card" data-name="банан">
+                    <img src="banana.webp" alt="Банан">
+                    <span>Банан</span>
+                </div>
+                <div class="card" data-name="апельсин">
+                    <img src="orange.webp" alt="Апельсин">
+                    <span>Апельсин</span>
+                </div>
+                <div class="card" data-name="клубника">
+                    <img src="strawberry.jpg" alt="Клубника">
+                    <span>Клубника</span>
+                </div>
+                <div class="card" data-name="виноград">
+                    <img src="vine.jpg" alt="Виноград">
+                    <span>Виноград</span>
+                </div>
+                <div class="card" data-name="ананас">
+                    <img src="pinaple.jpg" alt="Ананас">
+                    <span>Ананас</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="slide" data-index="4">
+    <div class="task">
+        <h2>Задача 5. Галерея с увеличением</h2>
+        <p class="task-desc">Кликни на миниатюру — она появится в большом блоке.</p>
+        <div class="task-card gallery-card">
+            <div class="gallery-large" id="galleryLarge">
+                <img src="mem1.jpg" alt="мем1" id="galleryMainImg">
+            </div>
+            <div class="gallery-thumbs" id="galleryThumbs">
+                <div class="thumb active" data-img="mem1">
+                    <img src="mem1.jpg" alt="мем1">
+                </div>
+                <div class="thumb" data-img="mem2">
+                    <img src="mem2.jpg" alt="мем2">
+                </div>
+                <div class="thumb" data-img="mem3">
+                    <img src="mem3.jpg" alt="мем3">
+                </div>
+                <div class="thumb" data-img="mem4">
+                    <img src="mem4.jpg" alt="мем4">
+                </div>
+                <div class="thumb" data-img="mem5">
+                    <img src="mem5.jpg" alt="мем5">
+                </div>
+                <div class="thumb" data-img="mem6">
+                    <img src="mem6.jpg" alt="мем6">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+            <section class="slide" data-index="5">
+                <div class="task">
+                    <h2>Задача 6. Форма с валидацией</h2>
+                    <p class="task-desc">Имя не должно быть пустым. Email должен содержать @ и точку.</p>
+                    <div class="task-card">
+                        <form class="validation-form" id="validationForm" novalidate>
+                            <div class="form-group">
+                                <label>Имя:</label>
+                                <input type="text" class="input-field" id="formName" placeholder="Твоё имя">
+                                <span class="error-msg" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label>Email:</label>
+                                <input type="text" class="input-field" id="formEmail" placeholder="mail@example.com">
+                                <span class="error-msg" id="emailError"></span>
+                            </div>
+                            <button type="submit" class="btn">Отправить</button>
+                            <div class="success-msg" id="successMsg">Успешно отправлено!</div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <button class="arrow-btn next-btn" id="nextBtn" title="Следующая задача">❯</button>
+    </main>
+
+    <div class="dots" id="dots"></div>
+
+</body>
+</html>
